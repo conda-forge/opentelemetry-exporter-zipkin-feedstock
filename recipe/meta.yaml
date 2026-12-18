@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-exporter-zipkin" %}
-{% set version = "1.46.1" %}
+{% set version = "1.46.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_exporter_zipkin-{{ version }}.tar.gz
-  sha256: 11815d42d561f3279046585397da696386355e0a5a242a941cdc6543652944e8
+  sha256: 73c6e4811e440c89a4f5a667c5d5e22c1c6d768bb2f26dd46068954ef76fa1a8
 
 build:
   noarch: python
@@ -21,8 +21,8 @@ requirements:
     - hatchling
   run:
     - python >={{ python_min }}
-    - opentelemetry-exporter-zipkin-json ==1.46.1
-    - opentelemetry-exporter-zipkin-proto-http ==1.46.1
+    - opentelemetry-exporter-zipkin-json ==1.46.2
+    - opentelemetry-exporter-zipkin-proto-http ==1.46.2
 
 test:
   imports:
